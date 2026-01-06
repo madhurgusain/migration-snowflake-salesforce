@@ -2,20 +2,20 @@ import os
 
 # Salesforce Configuration - Load from environment variables
 SF_CONFIG = {
-    'username': os.getenv('SF_USERNAME', "madhur@lucasoil.com.snowflake"),
-    'password': os.getenv('SF_PASSWORD', "sK8HQcsy4YufcEu"),
-    'security_token': os.getenv('SF_SECURITY_TOKEN', "EmUQ9BqUG7zYFWcK4b4t87ii"),
+    'username': os.getenv('SF_USERNAME', ""),
+    'password': os.getenv('SF_PASSWORD', ""),
+    'security_token': os.getenv('SF_SECURITY_TOKEN', ""),
     'domain': os.getenv('SF_DOMAIN', 'test')
 }
 
 # Snowflake Configuration - Load from environment variables
 SNOWFLAKE_CONFIG = {
-    'user': os.getenv('SNOWFLAKE_USER', "JEFF_DAVIS"),
-    'password': os.getenv('SNOWFLAKE_PASSWORD', "Bumz$4nutterBarz"),
-    'account': os.getenv('SNOWFLAKE_ACCOUNT', "ZW93400-LUCAS_OIL_ACCT"),
-    'warehouse': os.getenv('SNOWFLAKE_WAREHOUSE', "SALESFORCE_INTEGRATION_WH"),
-    'database': os.getenv('SNOWFLAKE_DATABASE', "LUCAS_OIL"),
-    'schema': os.getenv('SNOWFLAKE_SCHEMA', "SALESFORCE_INTEGRATION"),
+    'user': os.getenv('SNOWFLAKE_USER', ""),
+    'password': os.getenv('SNOWFLAKE_PASSWORD', ""),
+    'account': os.getenv('SNOWFLAKE_ACCOUNT', ""),
+    'warehouse': os.getenv('SNOWFLAKE_WAREHOUSE', ""),
+    'database': os.getenv('SNOWFLAKE_DATABASE', ""),
+    'schema': os.getenv('SNOWFLAKE_SCHEMA', ""),
     'role': os.getenv('SNOWFLAKE_ROLE', "SALESFORCE_INTEGRATION_READER")
 }
 
